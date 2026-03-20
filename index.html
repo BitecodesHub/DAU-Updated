@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhirubhai Ambani University | Admissions 2026-27</title>
+  <meta name="description"
+    content="Apply now for B.Tech, M.Tech, M.Sc and Ph.D programs at Dhirubhai Ambani University, Gandhinagar. NAAC A+ accredited. Top placements at ₹42 LPA.">
+
+  <!-- Bootstrap 4 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <!-- AOS Animations -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="dau-navbar" id="navbar">
+    <div class="container">
+      <div class="nav-row">
+        <a href="#home" class="nav-logo-link">
+          <img src="images/dau-logo.png" alt="DAU Logo" class="nav-logo">
+        </a>
+        <div class="nav-capsule d-none d-lg-flex">
+          <a href="#why-dau" class="nav-link-custom">Why DAU</a>
+          <a href="#programs" class="nav-link-custom">Programs</a>
+          <a href="#placements" class="nav-link-custom">Placements</a>
+          <a href="#campus" class="nav-link-custom">Campus</a>
+          <a href="#contact" class="nav-link-custom">Contact</a>
+        </div>
+        <div class="nav-right d-none d-lg-flex">
+          <a href="tel:+917969080808" class="nav-phone">
+            <i class="fas fa-phone"></i> 079 69080808
+          </a>
+          <a href="#home" class="btn-apply">Apply Now</a>
+        </div>
+        <button class="navbar-toggler-custom d-lg-none" onclick="toggleMobile()">
+          <i class="fas fa-bars" id="menu-icon"></i>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#home" onclick="closeMobile()"><i class="fas fa-home"
+          style="width:20px;margin-right:12px;color:#e63946;font-size:14px;"></i> Home</a>
+      <a href="#programs" onclick="closeMobile()"><i class="fas fa-graduation-cap"
+          style="width:20px;margin-right:12px;color:#e63946;font-size:14px;"></i> Programs</a>
+      <a href="#why-dau" onclick="closeMobile()"><i class="fas fa-star"
+          style="width:20px;margin-right:12px;color:#e63946;font-size:14px;"></i> Why DAU</a>
+      <a href="#placements" onclick="closeMobile()"><i class="fas fa-briefcase"
+          style="width:20px;margin-right:12px;color:#e63946;font-size:14px;"></i> Placements</a>
+      <a href="#campus" onclick="closeMobile()"><i class="fas fa-building-columns"
+          style="width:20px;margin-right:12px;color:#e63946;font-size:14px;"></i> Campus</a>
+      <a href="#contact" onclick="closeMobile()"><i class="fas fa-envelope"
+          style="width:20px;margin-right:12px;color:#e63946;font-size:14px;"></i> Contact</a>
+      <a href="tel:+917969080808" onclick="closeMobile()"><i class="fas fa-phone"
+          style="width:20px;margin-right:12px;color:#e63946;font-size:14px;"></i> 079 69080808</a>
+      <a href="#home" class="btn-apply d-block text-center mt-2" onclick="closeMobile()"
+        style="justify-content:center;">Apply Now</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero-section" id="home">
+    <div class="hero-bg">
+      <img src="images/hero-banner.jpg" alt="DAU Campus" loading="eager">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content container" style="padding-top: 100px; padding-bottom: 60px;">
+      <div class="row align-items-center">
+        <!-- Left: Info -->
+        <div class="col-lg-7 mb-5 mb-lg-0" data-aos="fade-up">
+          <div class="hero-badge">
+            <i class="fas fa-university mr-1"></i> Formerly DA-IICT | Gandhinagar, Gujarat
+          </div>
+          <h1 class="hero-title">
+            Shape Your Future at<br>
+            <span class="highlight">Dhirubhai Ambani University</span>
+          </h1>
+          <p class="hero-desc">
+            A premier technology university offering world-class education in ICT,
+            Computer Science, and emerging technologies. Admissions open for 2026-27.
+          </p>
+          <div class="hero-stats" data-aos="fade-up" data-aos-delay="200">
+            <div class="hero-stat-item">
+              <span class="hero-stat-num">25+</span>
+              <span class="hero-stat-text">Years of Excellence</span>
+            </div>
+            <div class="hero-stat-item">
+              <span class="hero-stat-num">8000+</span>
+              <span class="hero-stat-text">Alumni Network</span>
+            </div>
+            <div class="hero-stat-item">
+              <span class="hero-stat-num">NAAC A+</span>
+              <span class="hero-stat-text">Accreditation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Admission Form (NoPaperForms Widget) -->
+        <div class="col-lg-5 d-flex justify-content-center justify-content-lg-end" data-aos="fade-left"
+          data-aos-delay="300">
+          <div class="npf-form-container">
+            <div class="npf-form-wrapper">
+              <div class="npf-form-header">
+                <img src="images/dau-logo.png" alt="DAU Logo" class="npf-form-logo">
+                <div class="npf-form-header-text">
+                  <h3>Inquiry Form</h3>
+                  <p>Get in touch with us</p>
+                </div>
+              </div>
+              <div class="npf_wgts" data-height="455px" data-w="94b45919beb7ba93de6ee3f2a9e101db"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div data-aos="fade-up">
+        <h2 class="section-title">About <span class="highlight">School of Technology</span></h2>
+        <div class="title-bar"></div>
+      </div>
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+          <img src="images/campus-1.jpg" alt="DAU Campus" class="about-img">
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <p class="about-text">
+            The School of Technology at Dhirubhai Ambani University (DAU) is a pioneering, forward-thinking institution
+            of higher education and research. Consistently recognised for its academic excellence, the School has been a
+            cornerstone of technical and intellectual rigour since its inception in 2001.
+          </p>
+          <p class="about-text">
+            Originally established as DA-IICT&mdash;one of India's first institutions dedicated to Information and
+            Communication Technology&mdash;it has evolved into a multidisciplinary university, accredited with an A+
+            grade by NAAC and honoured as a Centre of Excellence by the Government of Gujarat.
+          </p>
+          <div class="about-highlights">
+            <div class="about-highlight-item">
+              <i class="fas fa-shield-halved"></i>
+              <span>NAAC A+ Accredited</span>
+            </div>
+            <div class="about-highlight-item">
+              <i class="fas fa-award"></i>
+              <span>Centre of Excellence</span>
+            </div>
+            <div class="about-highlight-item">
+              <i class="fas fa-calendar-check"></i>
+              <span>Est. 2001</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY DAU SECTION ===== -->
+  <section class="why-dau-section" id="why-dau">
+    <div class="container">
+      <div data-aos="fade-up">
+        <h2 class="section-title">Why <span class="highlight">DAU</span></h2>
+        <div class="title-bar"></div>
+        <p class="section-desc">25+ years of academic excellence shaping India's brightest tech leaders since 2001</p>
+      </div>
+      <div class="why-split">
+        <!-- Left: Editorial headline -->
+        <div class="why-left" data-aos="fade-right">
+          <h2 class="why-headline">Built for the<br>ones who <em>build</em><br>the future.</h2>
+          <p class="why-subtext">Since 2001, Dhirubhai Ambani University has shaped some of India's sharpest tech minds
+            — through rigorous academics, real-world exposure, and a culture that rewards curiosity.</p>
+          <div class="why-proof">
+            <div class="why-proof-item">
+              <div class="why-proof-top">
+                <span class="why-proof-num" data-target="25">0</span><span class="why-proof-suffix">+</span>
+              </div>
+              <span class="why-proof-label">Years</span>
+            </div>
+            <div class="why-proof-item">
+              <div class="why-proof-top">
+                <span class="why-proof-num" data-target="8000">0</span><span class="why-proof-suffix">+</span>
+              </div>
+              <span class="why-proof-label">Alumni</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Numbered accordion list -->
+        <div class="why-right" data-aos="fade-left">
+          <div class="why-item active" onclick="toggleWhyItem(this)">
+            <div class="why-item-head">
+              <span class="why-item-num">01</span>
+              <span class="why-item-title">World-class Infrastructure</span>
+              <span class="why-item-toggle">+</span>
+            </div>
+            <div class="why-item-body">
+              <p>50-acre fully WiFi-enabled campus with smart classrooms, research centres, and modern hostels —
+                everything built for focused learning.</p>
+            </div>
+          </div>
+          <div class="why-item" onclick="toggleWhyItem(this)">
+            <div class="why-item-head">
+              <span class="why-item-num">02</span>
+              <span class="why-item-title">Faculty from IITs &amp; Global Universities</span>
+              <span class="why-item-toggle">+</span>
+            </div>
+            <div class="why-item-body">
+              <p>PhD-qualified professors who've published in top journals and bring both academic depth and industry
+                perspective.</p>
+            </div>
+          </div>
+          <div class="why-item" onclick="toggleWhyItem(this)">
+            <div class="why-item-head">
+              <span class="why-item-num">03</span>
+              <span class="why-item-title">Industry-Aligned Curriculum</span>
+              <span class="why-item-toggle">+</span>
+            </div>
+            <div class="why-item-body">
+              <p>Courses co-designed with industry partners, updated every semester to stay ahead of market demands in
+                AI, cloud, and systems.</p>
+            </div>
+          </div>
+          <div class="why-item" onclick="toggleWhyItem(this)">
+            <div class="why-item-head">
+              <span class="why-item-num">04</span>
+              <span class="why-item-title">Proven Placement Record</span>
+              <span class="why-item-toggle">+</span>
+            </div>
+            <div class="why-item-body">
+              <p>Dedicated Placement Cell ensures a transparent, structured, and student-centric recruitment process.
+              </p>
+            </div>
+          </div>
+          <div class="why-item" onclick="toggleWhyItem(this)">
+            <div class="why-item-head">
+              <span class="why-item-num">05</span>
+              <span class="why-item-title">Research &amp; Innovation Culture</span>
+              <span class="why-item-toggle">+</span>
+            </div>
+            <div class="why-item-body">
+              <p>50+ specialised labs, government-funded projects, and global collaborations turning ideas into
+                real-world impact.</p>
+            </div>
+          </div>
+          <div class="why-item" onclick="toggleWhyItem(this)">
+            <div class="why-item-head">
+              <span class="why-item-num">06</span>
+              <span class="why-item-title">Scholarships upto 100%</span>
+              <span class="why-item-toggle">+</span>
+            </div>
+            <div class="why-item-body">
+              <p>Merit-based and need-based financial aid ensuring no deserving student is held back by finances.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROGRAMMES SECTION ===== -->
+  <section class="programs-section" id="programs">
+    <div class="container">
+      <div data-aos="fade-up">
+        <h2 class="section-title">Our <span class="highlight">Programs</span></h2>
+        <div class="title-bar"></div>
+      </div>
+
+      <!-- Tab Navigation -->
+      <div class="prog-tabs" data-aos="fade-up" data-aos-delay="100">
+        <button class="prog-tab active" onclick="switchProgTab(this, 'ug')">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Undergraduate</span>
+          <span class="prog-tab-count">6</span>
+        </button>
+        <button class="prog-tab" onclick="switchProgTab(this, 'dual')">
+          <i class="fas fa-book-open"></i>
+          <span>Dual Degree</span>
+          <span class="prog-tab-count">2</span>
+        </button>
+        <button class="prog-tab" onclick="switchProgTab(this, 'pg')">
+          <i class="fas fa-user-graduate"></i>
+          <span>Postgraduate</span>
+          <span class="prog-tab-count">5</span>
+        </button>
+        <button class="prog-tab" onclick="switchProgTab(this, 'phd')">
+          <i class="fas fa-microscope"></i>
+          <span>PhD</span>
+          <span class="prog-tab-count">1</span>
+        </button>
+      </div>
+
+      <!-- Tab Panels -->
+      <div class="prog-panels" data-aos="fade-up" data-aos-delay="200">
+        <div class="prog-panel active" id="prog-ug">
+          <div class="prog-card">
+            <span class="prog-card-degree">B.Tech.</span>
+            <span class="prog-card-name">Information and Communication Technology (ICT)</span>
+            <span class="prog-card-dur">4 Years</span>
+          </div>
+          <div class="prog-card">
+            <span class="prog-card-degree">B.Tech. (Hons)</span>
+            <span class="prog-card-name">ICT with minor in Computational Science</span>
+            <span class="prog-card-dur">4 Years</span>
+          </div>
+          <div class="prog-card">
+            <span class="prog-card-degree">B.Tech.</span>
+            <span class="prog-card-name">Mathematics and Computing (MnC)</span>
+            <span class="prog-card-dur">4 Years</span>
+          </div>
+          <div class="prog-card">
+            <span class="prog-card-degree">B.Tech.</span>
+            <span class="prog-card-name">Electronics and VLSI Design (EVD)</span>
+            <span class="prog-card-dur">4 Years</span>
+          </div>
+          <div class="prog-card">
+            <span class="prog-card-degree">B.Tech.</span>
+            <span class="prog-card-name">Computer Science and Artificial Intelligence (CS-AI)</span>
+            <span class="prog-card-dur">4 Years</span>
+          </div>
+          <div class="prog-card">
+            <span class="prog-card-degree">B.Tech.</span>
+            <span class="prog-card-name">Electronics &amp; Communication Engineering &ndash; AI (ECE-AI)</span>
+            <span class="prog-card-dur">4 Years</span>
+          </div>
+        </div>
+
+        <div class="prog-panel" id="prog-dual">
+          <div class="prog-card">
+            <span class="prog-card-degree">B.S.-M.S.</span>
+            <span class="prog-card-name">Dual Degree in Information Technology</span>
+            <span class="prog-card-dur">5 Years</span>
+          </div>
+          <div class="prog-card">
+            <span class="prog-card-degree">B.S.-M.S.</span>
+            <span class="prog-card-name">Dual Degree in Data Science and Artificial Intelligence</span>
+            <span class="prog-card-dur">5 Years</span>
+          </div>
+        </div>
+
+        <div class="prog-panel" id="prog-pg">
+          <div class="prog-card">
+            <span class="prog-card-degree">M.Tech.</span>
+            <span class="prog-card-name">Information and Communication Technology (ICT)</span>
+            <span class="prog-card-dur">2 Years</span>
+          </div>
+          <div class="prog-card">
+            <span class="prog-card-degree">M.Sc.</span>
+            <span class="prog-card-name">Information Technology (IT)</span>
+            <span class="prog-card-dur">2 Years</span>
+          </div>
+          <div class="prog-card">
+            <span class="prog-card-degree">M.Sc.</span>
+            <span class="prog-card-name">Data Science (DS)</span>
+            <span class="prog-card-dur">2 Years</span>
+          </div>
+          <div class="prog-card">
+            <span class="prog-card-degree">M.Sc.</span>
+            <span class="prog-card-name">Agriculture Analytics (AA)</span>
+            <span class="prog-card-dur">2 Years</span>
+          </div>
+          <div class="prog-card">
+            <span class="prog-card-degree">M.Des.</span>
+            <span class="prog-card-name">Intelligent User Experience Design (IUxD)</span>
+            <span class="prog-card-dur">2 Years</span>
+          </div>
+        </div>
+
+        <div class="prog-panel" id="prog-phd">
+          <div class="prog-card">
+            <span class="prog-card-degree">Ph.D</span>
+            <span class="prog-card-name">Regular &amp; Part-Time</span>
+            <span class="prog-card-dur">4-6 Years</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PLACEMENT OVERVIEW SECTION ===== -->
+  <section class="placement-section" id="placements">
+    <div class="container">
+      <div data-aos="fade-up">
+        <h2 class="section-title">Placement <span class="highlight">Overview</span></h2>
+        <div class="title-bar"></div>
+        <p class="section-desc">Consistently outstanding placement records with top global and domestic recruiters</p>
+      </div>
+
+      <!-- UG vs PG Comparison Cards -->
+      <div class="placement-compare" data-aos="fade-up" data-aos-delay="200">
+        <div class="placement-compare-card placement-compare-ug">
+          <div class="pcc-header">
+            <i class="fas fa-graduation-cap pcc-icon"></i>
+            <span class="pcc-level">Undergraduate</span>
+          </div>
+          <div class="pcc-stats">
+            <div class="pcc-stat pcc-stat-main">
+              <span class="pcc-stat-num">₹91.90 LPA</span>
+              <span class="pcc-stat-label">Highest</span>
+            </div>
+            <div class="pcc-stat">
+              <span class="pcc-stat-num">₹17.08 LPA</span>
+              <span class="pcc-stat-label">Average</span>
+            </div>
+            <div class="pcc-stat">
+              <span class="pcc-stat-num">₹15.28 LPA</span>
+              <span class="pcc-stat-label">Median</span>
+            </div>
+          </div>
+        </div>
+        <div class="placement-compare-card placement-compare-pg">
+          <div class="pcc-header">
+            <i class="fas fa-user-graduate pcc-icon"></i>
+            <span class="pcc-level">Postgraduate</span>
+          </div>
+          <div class="pcc-stats">
+            <div class="pcc-stat pcc-stat-main">
+              <span class="pcc-stat-num">₹25.00 LPA</span>
+              <span class="pcc-stat-label">Highest</span>
+            </div>
+            <div class="pcc-stat">
+              <span class="pcc-stat-num">₹6.90 LPA</span>
+              <span class="pcc-stat-label">Average</span>
+            </div>
+            <div class="pcc-stat">
+              <span class="pcc-stat-num">₹5.40 LPA</span>
+              <span class="pcc-stat-label">Median</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recruiter Logos -->
+      <div class="recruiter-logos">
+        <h2 class="section-title"><span class="highlight">Recruiters</span></h2>
+        <div class="title-bar"></div>
+        <p class="section-desc">The world's leading companies choose our industry-ready graduates</p>
+        <div class="recruiter-grid">
+          <div class="recruiter-logo-item"><img src="images/logos/image1.png" alt="Logo 1" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image2.png" alt="Logo 2" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image3.png" alt="Logo 3" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image4.png" alt="Logo 4" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image5.png" alt="Logo 5" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image6.png" alt="Logo 6" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image7.png" alt="Logo 7" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image8.jpeg" alt="Logo 8" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image9.png" alt="Logo 9" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image10.png" alt="Logo 10" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image11.jpeg" alt="Logo 11" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image12.png" alt="Logo 12" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image13.png" alt="Logo 13" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image14.jpeg" alt="Logo 14" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image15.jpeg" alt="Logo 15" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image16.png" alt="Logo 16" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image17.jpeg" alt="Logo 17" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image18.png" alt="Logo 18" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image19.png" alt="Logo 19" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image20.png" alt="Logo 20" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image21.png" alt="Logo 21" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image22.png" alt="Logo 22" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image23.png" alt="Logo 23" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image24.png" alt="Logo 24" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image25.png" alt="Logo 25" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image26.png" alt="Logo 26" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image27.png" alt="Logo 27" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image28.png" alt="Logo 28" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image29.png" alt="Logo 29" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image30.png" alt="Logo 30" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image31.png" alt="Logo 31" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image32.png" alt="Logo 32" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image33.png" alt="Logo 33" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image34.png" alt="Logo 34" loading="lazy"></div>
+          <div class="recruiter-logo-item"><img src="images/logos/image35.png" alt="Logo 35" loading="lazy"></div>
+        </div>
+        <p class="recruiter-more">and more...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CAMPUS SECTION ===== -->
+  <section class="life-section" id="campus">
+    <div class="container">
+      <div data-aos="fade-up">
+        <h2 class="section-title">Our <span class="highlight">Campus</span></h2>
+        <div class="title-bar"></div>
+        <p class="section-desc">World-class infrastructure spread across a 50-acre WiFi-enabled campus</p>
+      </div>
+
+      <!-- Facility tags -->
+      <div class="life-tags" data-aos="fade-up" data-aos-delay="100">
+        <div class="life-tag"><span class="prog-chevron">›</span> Computer Lab</div>
+        <div class="life-tag"><span class="prog-chevron">›</span> Gym</div>
+        <div class="life-tag"><span class="prog-chevron">›</span> Hall of Residence</div>
+        <div class="life-tag"><span class="prog-chevron">›</span> Lecture Complex</div>
+        <div class="life-tag"><span class="prog-chevron">›</span> Library</div>
+        <div class="life-tag"><span class="prog-chevron">›</span> Sports Complex</div>
+      </div>
+
+      <!-- Auto-scrolling image carousel -->
+      <div class="life-scroll-container">
+        <div class="life-scroll-track">
+          <div class="life-scroll-card">
+            <img src="images/Cpmputer_Lab.jpg" alt="Computer Lab">
+            <div class="life-scroll-label">Computer Lab</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/Gym.jpg" alt="Gym">
+            <div class="life-scroll-label">Gym</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/Hall_Of_Residence (1).jpg" alt="Hall of Residence">
+            <div class="life-scroll-label">Hall of Residence</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/lecture-complex.jpg" alt="Lecture Complex">
+            <div class="life-scroll-label">Lecture Complex</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/Library.jpg" alt="Library">
+            <div class="life-scroll-label">Library</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/Sports-Complex.jpeg" alt="Sports Complex">
+            <div class="life-scroll-label">Sports Complex</div>
+          </div>
+          <!-- Duplicate for seamless loop -->
+          <div class="life-scroll-card">
+            <img src="images/Cpmputer_Lab.jpg" alt="Computer Lab">
+            <div class="life-scroll-label">Computer Lab</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/Gym.jpg" alt="Gym">
+            <div class="life-scroll-label">Gym</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/Hall_Of_Residence.jpg" alt="Hall of Residence">
+            <div class="life-scroll-label">Hall of Residence</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/lecture-complex.jpg" alt="Lecture Complex">
+            <div class="life-scroll-label">Lecture Complex</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/Library.jpg" alt="Library">
+            <div class="life-scroll-label">Library</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/Sports-Complex.jpeg" alt="Sports Complex">
+            <div class="life-scroll-label">Sports Complex</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DAU LIFE SECTION ===== -->
+  <section class="life-section dau-life-section" id="dau-life">
+    <div class="container">
+      <div data-aos="fade-up">
+        <h2 class="section-title">DAU <span class="highlight">Life</span></h2>
+        <div class="title-bar"></div>
+        <p class="section-desc">Beyond academics — a vibrant culture of events, hackathons, and celebrations</p>
+      </div>
+
+      <!-- Life tags -->
+      <div class="life-tags" data-aos="fade-up" data-aos-delay="100">
+        <div class="life-tag"><span class="prog-chevron">›</span> Bollywood Day</div>
+        <div class="life-tag"><span class="prog-chevron">›</span> Concerts</div>
+        <div class="life-tag"><span class="prog-chevron">›</span> Convocation</div>
+        <div class="life-tag"><span class="prog-chevron">›</span> Dayro</div>
+        <div class="life-tag"><span class="prog-chevron">›</span> Ganesh Visarjan</div>
+        <div class="life-tag"><span class="prog-chevron">›</span> Hackathons</div>
+        <div class="life-tag"><span class="prog-chevron">›</span> Pronight</div>
+        <div class="life-tag"><span class="prog-chevron">›</span> Sports</div>
+      </div>
+
+      <!-- Auto-scrolling image carousel (reverse direction) -->
+      <div class="life-scroll-container">
+        <div class="life-scroll-track life-scroll-track-reverse">
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Bollywood Day.jpg" alt="Bollywood Day">
+            <div class="life-scroll-label">Bollywood Day</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Concerts.jpg" alt="Concerts">
+            <div class="life-scroll-label">Concerts</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Convocation.JPG" alt="Convocation">
+            <div class="life-scroll-label">Convocation</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Dayro.jpg" alt="Dayro">
+            <div class="life-scroll-label">Dayro</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Ganesh Visarjan.jpg" alt="Ganesh Visarjan">
+            <div class="life-scroll-label">Ganesh Visarjan</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Hackathons.jpg" alt="Hackathons">
+            <div class="life-scroll-label">Hackathons</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Pronight.jpg" alt="Pronight">
+            <div class="life-scroll-label">Pronight</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Sports.jpg" alt="Sports">
+            <div class="life-scroll-label">Sports</div>
+          </div>
+          <!-- Duplicate for seamless loop -->
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Bollywood Day.jpg" alt="Bollywood Day">
+            <div class="life-scroll-label">Bollywood Day</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Concerts.jpg" alt="Concerts">
+            <div class="life-scroll-label">Concerts</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Convocation.JPG" alt="Convocation">
+            <div class="life-scroll-label">Convocation</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Dayro.jpg" alt="Dayro">
+            <div class="life-scroll-label">Dayro</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Ganesh Visarjan.jpg" alt="Ganesh Visarjan">
+            <div class="life-scroll-label">Ganesh Visarjan</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Hackathons.jpg" alt="Hackathons">
+            <div class="life-scroll-label">Hackathons</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Pronight.jpg" alt="Pronight">
+            <div class="life-scroll-label">Pronight</div>
+          </div>
+          <div class="life-scroll-card">
+            <img src="images/DAU-Life/Sports.jpg" alt="Sports">
+            <div class="life-scroll-label">Sports</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="dau-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/dau-logo.png" alt="DAU Logo" class="footer-logo">
+          <p>A premier technology university in Gandhinagar, Gujarat.</p>
+        </div>
+        <div class="footer-links">
+          <h6>Quick Links</h6>
+          <a href="#programs">Programs</a>
+          <a href="#placements">Placements</a>
+          <a href="#campus">Campus Life</a>
+          <a href="#why-dau">Why DAU</a>
+        </div>
+        <div class="footer-contact">
+          <h6>Contact</h6>
+          <p><i class="fas fa-map-marker-alt"></i> DAIICT-campus, near Reliance Cross Rd, Gandhinagar, Gujarat 382007
+          </p>
+          <p><i class="fas fa-phone"></i> 079 69080808</p>
+          <p><i class="fas fa-envelope"></i> pg_admissions@dau.ac.in</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dhirubhai Ambani University. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Libraries -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <script src="script.js"></script>
+  <script
+    type="text/javascript"> var s = document.createElement("script"); s.type = "text/javascript"; s.async = true; s.src = "https://widgets.in6.nopaperforms.com/emwgts.js"; document.body.appendChild(s); </script>
+
+</body>
+
+</html>
